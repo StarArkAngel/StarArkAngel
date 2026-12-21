@@ -48,6 +48,8 @@ Current systems include skinning, lighting, particles, 3d audio, 2D sprites, and
 
 about 40% complete and has reached ~153804 lines of real code across 1998 files(.c .cpp .h .hlsl).
 
+![](https://github.com/StarArkAngel/StarArkAngel/blob/main/CityMini.gif)
+
 [![Particles](https://img.youtube.com/vi/w8hPSIbEbSI/0.jpg)](https://youtu.be/w8hPSIbEbSI)
 
 <img width="500" height="600" alt="Screenshot 2026-08-28 120807" src="https://github.com/user-attachments/assets/fd6639bf-2e2a-43f8-87db-f83ede2a524e" />
